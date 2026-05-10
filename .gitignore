@@ -1,0 +1,28 @@
+node_modules/
+dist/
+build/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# local Hasura state
+hasura/.hasura/
+hasura/.env
+
+# backups / dumps
+*.dump
+*.sql.gz
+*.backup
+backups/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# logs
+*.log
+logs/

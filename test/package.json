@@ -1,0 +1,12 @@
+{
+  "name": "hasura-keycloak-e2e-tests",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest --runInBand --verbose"
+  },
+  "devDependencies": {
+    "dotenv": "^17.4.2",
+    "jest": "^30.4.2"
+  }
+}
